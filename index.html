@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rodrigo Labajos · Desarrollador</title>
+  <meta name="description" content="Portfolio de Rodrigo Labajos, desarrollador de aplicaciones web y multiplataforma en Málaga.">
+  <meta name="theme-color" content="#1E2422">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="hero band" id="inicio">
+    <div class="wrap hero__inner">
+      <div>
+        <h1 class="hero__title">Rodrigo<br>Labajos</h1>
+        <p class="hero__role">Desarrollador de aplicaciones web y multiplataforma en Málaga. Hago herramientas útiles, webs y algún que otro juego.</p>
+        <div class="btns">
+          <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="#contacto">Contactar</a>
+        </div>
+      </div>
+
+      <svg class="route" viewBox="0 0 560 460" role="img" aria-labelledby="route-title">
+        <title id="route-title">Mi ruta: bachillerato, FP de DAW, prácticas en Viewnext, DAM en curso y la siguiente parada</title>
+        <defs>
+          <pattern id="cuadricula" width="28" height="28" patternUnits="userSpaceOnUse">
+            <path d="M28 0H0V28" fill="none" stroke="#2A3330" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="560" height="460" fill="url(#cuadricula)"/>
+        <path d="M0 150 C140 120 260 190 560 140" stroke="#28302D" stroke-width="18" fill="none"/>
+        <path d="M190 0 C210 160 150 300 220 460" stroke="#28302D" stroke-width="18" fill="none"/>
+        <path id="ruta" d="M60 400 C120 400 140 320 200 300 S300 300 320 240 S300 140 380 120 S500 100 500 50"
+              fill="none" stroke="#5FD3A5" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+
+        <g class="stop"><circle cx="60" cy="400" r="12"/><text x="84" y="428" class="stop__year">2024</text><text x="84" y="450" class="stop__name">FP DAW</text></g>
+        <g class="stop"><circle cx="200" cy="300" r="12"/><text x="224" y="330" class="stop__year">2026</text><text x="224" y="352" class="stop__name">Prácticas</text></g>
+        <g class="stop"><circle cx="320" cy="240" r="12"/><text x="344" y="262" class="stop__year">Ahora</text><text x="344" y="284" class="stop__name">DAM</text></g>
+        <g class="stop stop--end"><circle cx="500" cy="50" r="16"/><text x="476" y="40" class="stop__year" text-anchor="end">Siguiente parada</text><text x="476" y="62" class="stop__name" text-anchor="end">Tu equipo</text></g>
+
+        <circle r="9" fill="#F0F5F3" id="van">
+          <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#ruta"/></animateMotion>
+        </circle>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <section class="band about" id="sobre-mi">
+      <div class="wrap about__inner">
+        <div>
+          <h2>Sobre mí</h2>
+          <p>Soy Técnico Superior en Desarrollo de Aplicaciones Web y ahora estoy cursando Desarrollo de Aplicaciones Multiplataforma. En mis prácticas trabajé como técnico de soporte en una plataforma bancaria en producción: clasificaba incidencias, consultaba código Java y COBOL y hacía diagnósticos con SQL de solo lectura.</p>
+          <p>De ahí salió mi proyecto favorito: una herramienta de triaje de incidencias con una IA local integrada. Me gusta construir cosas que resuelven un problema real, aunque sean pequeñas, y aprender por mi cuenta lo que no me enseñan en clase.</p>
+        </div>
+        <aside class="profile" aria-label="Datos rápidos">
+          <div class="profile__status">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <strong>Disponible</strong>
+              <span>Primer puesto junior o prácticas de DAM</span>
+            </div>
+          </div>
+
+          <p class="profile__place">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Málaga, España
+          </p>
+
+          <div class="profile__block">
+            <h3>Lenguajes</h3>
+            <ul class="chips"><li>Java</li><li>PHP</li><li>Python</li><li>JavaScript</li><li>SQL</li></ul>
+          </div>
+          <div class="profile__block">
+            <h3>Web y herramientas</h3>
+            <ul class="chips chips--soft"><li>HTML5</li><li>CSS3</li><li>Git</li><li>GitHub</li><li>MySQL</li><li>Linux</li></ul>
+          </div>
+          <div class="profile__block">
+            <h3>Idiomas</h3>
+            <ul class="langs">
+              <li><span>Español</span><span class="bar"><i style="width:100%"></i></span><em>Nativo</em></li>
+              <li><span>Inglés</span><span class="bar"><i style="width:60%"></i></span><em>Intermedio</em></li>
+              <li><span>Francés</span><span class="bar"><i style="width:30%"></i></span><em>Básico</em></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band projects" id="proyectos">
+      <div class="wrap">
+        <h2>Proyectos</h2>
+        <div class="grid grid--featured">
+
+          <article class="card card--featured">
+            <p class="card__state">Proyecto individual</p>
+            <h3>Herramienta de triaje de incidencias</h3>
+            <p>Herramienta interna que clasifica incidencias de soporte y propone su prioridad. Incluye un chat con una IA local para resolver dudas sobre los tickets sin enviar datos fuera.</p>
+            <ul class="tags"><li>Python</li><li>SQLite</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>IA local</li></ul>
+            <p class="card__links"><a href="https://github.com/rodrigolabajos/herramienta-triaje-incidencias">Ver código</a></p>
+          </article>
+
+          <article class="card card--featured">
+            <p class="card__state">TFG de DAW, en equipo</p>
+            <h3>Kronet</h3>
+            <p>Plataforma de banco de tiempo: la gente intercambia servicios pagando en horas en lugar de dinero. Arquitectura MVC hecha a mano.</p>
+            <ul class="tags"><li>PHP</li><li>MVC</li><li>SQL</li><li>JavaScript</li></ul>
+            <p class="card__links"><a href="https://github.com/rodrigolabajos/kronet">Ver código</a></p>
+          </article>
+
+        </div>
+        <div class="grid">
+
+          <article class="card">
+            <p class="card__state">En desarrollo</p>
+            <h3>Servidor MCP propio</h3>
+            <p>Servidor del protocolo MCP para que agentes de IA puedan usar herramientas propias. Mi forma de aprender cómo se conectan los modelos con el mundo real.</p>
+            <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>MCP</li></ul>
+          </article>
+
+          <article class="card">
+            <p class="card__state">Proyecto de clase, en equipo</p>
+            <h3>JARI</h3>
+            <p>Concepto de app móvil que lee tarjetas físicas por NFC; cada tarjeta desbloquea un minijuego. Me encargué de la identidad visual y legal: logo, paleta, tipografías y registro de marca.</p>
+            <ul class="tags"><li>Android</li><li>NFC</li><li>Diseño de marca</li></ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="trayectoria">
+      <div class="wrap">
+        <h2>Trayectoria</h2>
+        <div class="columns">
+          <div>
+            <h3 class="columns__title">Experiencia</h3>
+            <ol class="path">
+              <li><span class="path__when">2026</span><div><h3>Técnico de soporte en prácticas, Viewnext (grupo IBM)</h3><p>Soporte de una plataforma bancaria: triaje de incidencias con ITSM, consulta de código Java y COBOL y diagnósticos SQL de solo lectura.</p></div></li>
+              <li><span class="path__when">2025 – 2026</span><div><h3>Repartidor, Givit Delivery Coop</h3><p>Gestión de rutas y tiempos en entornos de alta demanda, cumpliendo objetivos de entrega y atención al cliente.</p></div></li>
+              <li><span class="path__when">2024</span><div><h3>Reparto y hostelería, Castillo Sempere S.L.</h3><p>Reparto con tiempos ajustados, apoyo en cocina, almacén y atención en sala.</p></div></li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="columns__title">Formación</h3>
+            <ol class="path">
+              <li><span class="path__when">2026 – hoy</span><div><h3>CFGS Desarrollo de Aplicaciones Multiplataforma</h3><p>MEDAC Nova, Málaga. Java, acceso a datos, procesos e hilos, Android, interfaces y gestión empresarial.</p></div></li>
+              <li><span class="path__when">2024 – 2026</span><div><h3>CFGS Desarrollo de Aplicaciones Web</h3><p>MEDAC Nova, Málaga. Proyecto final: Kronet, una plataforma de banco de tiempo en PHP. </p></div></li>
+              <li><span class="path__when">2022 – 2024</span><div><h3>Bachillerato de Ciencias y Tecnología</h3><p>I.E.S. Universidad Laboral, Málaga.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="band contact" id="contacto">
+    <div class="wrap">
+      <h2>¿Hablamos?</h2>
+      <p>Estoy buscando mi primera oportunidad como desarrollador. Si tienes un puesto, unas prácticas o un proyecto, escríbeme.</p>
+      <p class="contact__mail"><a href="mailto:rolaca1173@gmail.com">rolaca1173@gmail.com</a></p>
+      <div class="btns">
+        <a class="btn btn--primary" href="www.linkedin.com/in/rodrigolabajos">LinkedIn</a>
+        <a class="btn btn--ghost" href="https://github.com/rodrigolabajos">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">Rodrigo Labajos, Málaga, <span id="year">2026</span></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
