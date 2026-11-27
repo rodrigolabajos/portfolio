@@ -26,13 +26,3 @@ portfolio/
 | Jade oscuro | `#23735A` | Enlaces y fechas sobre fondo claro |
 | Fondo | `#F0F5F3` | Fondo general |
 | Texto | `#0F1312` | Texto principal |
-
-## Verlo en local
-
-Abre `index.html` en el navegador. No necesita instalar nada.
-
-## Publicarlo en GitHub Pages
-
-1. Crea un repositorio llamado `rodrigolabajos.github.io`.
-2. Sube el contenido de esta carpeta a la rama `main`.
-3. En unos minutos estará en https://rodrigolabajos.github.io
